@@ -1,7 +1,7 @@
 ---
 title:          "From Gameplay to Policy: Towards Scalable Robot Data Collection via Gamified Robot-Free Interaction"
 date:           2026-11-31 00:01:00 +0800
-selected:       false
+selected:       true
 pub:            "Under Review"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
